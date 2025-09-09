@@ -1,0 +1,8 @@
+print("Hello, World!")
+print("Welcome to the FirstQwenProject!")
+print("")
+print("This project now includes a Tetris game implementation.")
+print("To run the Tetris game:")
+print("1. Make sure you have Python and Pygame installed")
+print("2. Run 'python tetris.py' in this directory")
+print("3. Check the README.md file for more detailed instructions")
